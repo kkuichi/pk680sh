@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pretest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>🧠 Pretest</h1>
+
+    <div id="test-container">
+        <div class="question-header">
+            <p class="left"><strong>Question:</strong></p>
+            <p class="right" id="question-counter"></p>
+        </div>
+
+        <p class="left-align"><span id="question-text"></span></p>
+        <pre id="question-code" class="question-code"><code class="language-python"></code></pre>
+        <p class="category-label" id="category"></p>
+
+        <div id="mcq-options" class="options-container"></div>
+
+        <input type="hidden" id="question_id">
+
+        <p id="result-message" class="btn-container"></p>
+
+        <button id="submit-answer">Submit Answer</button>
+        <button id="next-question" style="margin-top:10px; display:none;">➡️ Next Question</button>
+    </div>
+</div>
+
+<script src="predtest.js"></script>
+<script src="/script.js"></script>
+<script>
+  checkAccessCode();
+</script>
+</body>
+</html>

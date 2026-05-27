@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+.vs/
+.vscode/
+
+attachments/student_testing_app/backend/flask_session/
+attachments/student_testing_app/.env
+attachments/student_testing_app/NewAccountsCheck.txt
+attachments/student_testing_app/student_data/
+attachments/student_testing_app/student_answear_data

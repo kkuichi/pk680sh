@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Main Test</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>Main Test</h1>
+
+    <div id="test-container">
+        <div class="question-header">
+            <p class="left"><strong>Question:</strong></p>
+            <p class="right" id="question-counter"></p>
+        </div>
+
+        <p id="instruction" class="left-align"></p>
+
+        <div id="meta-row">
+            <div id="input-block">
+                <div style="display: flex; align-items: center; margin-top: 20px;">
+                    <p style="margin: 0; margin-right: 8px;"><strong>Input:</strong></p>
+                    <div class="tooltip">
+                        <span style="font-weight: bold; font-size: 14px; border-radius: 50%; background: #ddd; padding: 0 6px;">i</span>
+                        <span class="tooltiptext">
+                            Do not forget to use the input provided in the question.
+                            In some cases, you may also need to use print().
+                            The output of your code will be shown below your answer.
+                        </span>
+                    </div>
+                </div>
+
+                <pre id="input" class="input-plain"></pre>
+            </div>
+
+            <div id="output-format-box" style="display: none;">
+                <p class="output-format-label"><strong>Expected output format:</strong></p>
+                <div id="output-format-hint" class="left-align"></div>
+            </div>
+        </div>
+
+        <div class="category-ai-row">
+            <p id="category" class="category-label"></p>
+
+            <!-- [pk680sh] Odznak ukazuje, či je AI asistent pre aktuálnu otázku dostupný. -->
+            <div
+                id="ai-status-badge"
+                class="ai-status-badge ai-off"
+                role="status"
+                aria-live="polite"
+            >
+                AI Assistant: OFF
+            </div>
+        </div>
+        <textarea id="student_code" name="code"></textarea>
+        
+        <input type="hidden" id="question_id">
+
+        <pre id="output-box" style="display:none; background:#f8f8f8; padding:10px; margin-top:10px; text-align:left; border:1px solid #ccc; border-radius:5px;
+                                    white-space:pre-wrap; word-break:break-word; overflow-x:auto;"></pre>
+
+        <div id="solution-box" style="display: none; text-align: left;">
+            <h3>Correct Solution:</h3>
+            <pre id="solution-code" style="
+                background: #f4f4f4;
+                padding: 10px;
+                white-space: pre-wrap;
+                word-break: break-word;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+                text-align: left;
+            "></pre>
+        </div>
+
+        <button id="submit-answer">Submit Answer</button>
+        <button id="idk-answer" type="button">I don't know</button>
+        <button id="next-question" style="margin-top:10px; display:none;">➡️ Next Question</button>
+        <p class="btn-container" id="result-message"></p>
+
+        <!-- [pk680sh] Panel AI chatu sa zobrazí až po odomknutí z backendu. -->
+        <div id="llm-chat" class="llm-chat hidden">
+            <h3>AI Assistant (Question / Answer)</h3>
+            <p class="qa-note">Ask a question about the code. Below you will see question-answer pairs.</p>
+            <div id="chat-messages" class="chat-messages hidden"></div>
+            <textarea id="chat-input" placeholder="Ask a question about your code or the task..."></textarea>
+            <button id="send-chat">Send Question</button>
+        </div>
+        <details class="coding-helper">
+            <summary>How to solve coding tasks?</summary>
+
+            <p>
+                Coding tasks may use different input formats. Always read the task description and the displayed input carefully.
+            </p>
+
+            <h4>1. Hidden variable input</h4>
+            <p>
+                If you see only a variable name and type, for example:
+            </p>
+
+            <pre class="tutorial-code">items: list[int]</pre>
+
+            <p>
+                it means that the variable <code>items</code> is already prepared by the system.
+                You can use it directly in your code.
+            </p>
+
+            <pre class="tutorial-code">total = 0
+            for item in items:
+                total += item
+
+            print(total)</pre>
+
+            <h4>2. Visible input value</h4>
+            <p>
+                Sometimes the exact input value is visible, for example:
+            </p>
+
+            <pre class="tutorial-code">[1, 2, 3, 4]</pre>
+
+            <p>
+                In that case, solve the task based on the displayed value or use the starter code if a variable is already provided.
+            </p>
+
+            <h4>3. No input</h4>
+            <p>
+                If the input field is empty or contains no usable value, the task can be solved without external input.
+            </p>
+
+            <p>
+                Print only the required result. Do not print the original input directly unless the task explicitly asks for it.
+            </p>
+        </details>
+    </div>
+</div>
+
+<script src="hlavnytest.js?v=20260327-2"></script>
+<script src="/config.js"></script>
+<script src="/script.js?v=20260322-1"></script>
+<script>
+  checkAccessCode();
+</script>
+</body>
+</html>

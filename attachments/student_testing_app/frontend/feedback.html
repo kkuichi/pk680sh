@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Questionnaire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Please fill out this questionnaire.</h1>
+    <form id="feedback-form">
+      <label>What is your gender?</label><br />
+      <select name="gender" required>
+        <option value="">-- Select --</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+        <option value="Prefer not to say">Prefer not to say</option>
+      </select><br /><br />
+
+      <label>How old are you?</label><br />
+      <input type="number" name="age" required min="10" max="100" /><br /><br />
+
+      <label>What is your programming experience?</label><br />
+      <select name="experience" required>
+        <option value="None">None</option>
+        <option value="Basic">Basic</option>
+        <option value="Advanced">Advanced</option>
+        <option value="Professional">Professional</option>
+      </select><br /><br />
+
+      <label>What is your field of study?</label><br />
+      <input type="text" name="field_of_study" required /><br /><br />
+
+      <label>Did you understand the tasks?</label><br />
+      <select name="understand_questions" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Was the application intuitive for you to use?</label><br />
+      <select name="easy_navigation" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>How would you rate your motivation during the test?</label><br />
+      <select name="motivation_level" required>
+        <option value="">-- Select --</option>
+        <option value="High">High</option>
+        <option value="Rather high">Rather high</option>
+        <option value="Rather low">Rather low</option>
+        <option value="Low">Low</option>
+      </select><br /><br />
+
+      <label>Did the feedback on your answers help you?</label><br />
+      <select name="helpful_feedback" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Was the test useful for you?</label><br />
+      <select name="overall_usefulness" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Do you think the tasks matched your level appropriately?</label><br />
+      <select name="difficulty_match" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Do you think your programming skills improved?</label><br />
+      <select name="improved_skills" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Approximately how much time did you spend completing the test?</label><br />
+      <select name="time_spent" required>
+        <option value="">-- Select --</option>
+        <option value="Less than 20 minutes">Less than 20 minutes</option>
+        <option value="20-40 minutes">20-40 minutes</option>
+        <option value="40-60 minutes">40-60 minutes</option>
+        <option value="More than 1 hour">More than 1 hour</option>
+      </select><br /><br />
+
+      <label>Would you like to solve more tasks like these in the future?</label><br />
+      <select name="future_interest" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Were you satisfied with the visual style and design of the application?</label><br />
+      <select name="ui_satisfaction" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <!-- [pk680sh] Otázky k adaptívnym nápovedám, ktoré generuje AI podpora. -->
+      <label>Did the hints help you move closer to the correct solution?</label><br />
+      <select name="hints_helpful" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Were the hints clear and understandable?</label><br />
+      <select name="hints_clear" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <!-- [pk680sh] Otázky hodnotia použiteľnosť interaktívneho AI chatu. -->
+      <label>Did the AI question-answer chat help you better understand your mistake?</label><br />
+      <select name="chat_understanding" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <label>Were the answers from the AI chat relevant to your question and task?</label><br />
+      <select name="chat_relevance" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <!-- [pk680sh] Porovnanie pomáha vyhodnotiť, či boli užitočnejšie nápovedy alebo AI chat. -->
+      <label>Which support feature was more useful for you?</label><br />
+      <select name="preferred_support" required>
+        <option value="">-- Select --</option>
+        <option value="Hints">Hints</option>
+        <option value="AI chat">AI chat</option>
+        <option value="Both equally">Both equally</option>
+        <option value="Neither">Neither</option>
+      </select><br /><br />
+
+      <!-- [pk680sh] Samostatne sa sleduje spoločný efekt nápovedí a AI chatu na učenie. -->
+      <label>Did the combination of hints and AI chat improve your overall learning experience?</label><br />
+      <select name="combined_support_effect" required>
+        <option value="">-- Select --</option>
+        <option value="Yes">Yes</option>
+        <option value="Rather yes">Rather yes</option>
+        <option value="Rather no">Rather no</option>
+        <option value="No">No</option>
+      </select><br /><br />
+
+      <!-- [pk680sh] Otvorené odpovede zachytávajú kvalitatívnu spätnú väzbu k AI podpore. -->
+      <label>What was the most useful aspect of the hints?</label><br />
+      <textarea name="hints_best_part" rows="3" style="width: 100%;"></textarea><br /><br />
+
+      <label>What was the most useful or problematic aspect of the AI question-answer chat?</label><br />
+      <textarea name="chat_best_or_problematic" rows="3" style="width: 100%;"></textarea><br /><br />
+
+      <label>Do you have any suggestions for improvement?</label><br />
+      <textarea name="improvement_suggestion" rows="4" style="width: 100%;"></textarea><br /><br />
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </div>
+
+  <script src="feedback.js"></script>
+  <script src="/script.js"></script>
+  <script>
+    checkAccessCode();
+  </script>
+</body>
+</html>

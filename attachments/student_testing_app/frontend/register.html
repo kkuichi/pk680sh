@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sign Up</h1>
+
+        <form id="register-form">
+            <input type="text" id="name" placeholder="First name" required>
+            <input type="text" id="surname" placeholder="Last name" required>
+            <input type="text" id="login" placeholder="Username" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <input type="password" id="password2" placeholder="Repeat password" required>
+
+            <h3>Initial Questionnaire</h3>
+
+            <label for="python_experience">Do you already have previous programming experience in Python?</label>
+            <select id="python_experience" required>
+                <option value="" disabled selected hidden>Select an option</option>
+                <option value="none">No experience</option>
+                <option value="basic">Basic experience</option>
+                <option value="intermediate">Intermediate experience</option>
+                <option value="advanced">Advanced experience</option>
+            </select>
+
+            <label for="python_frequency">How often do you program in Python?</label>
+            <select id="python_frequency" required>
+                <option value="" disabled selected hidden>Select an option</option>
+                <option value="rarely">Rarely</option>
+                <option value="sometimes">Sometimes</option>
+                <option value="regularly">Regularly</option>
+                <option value="very_often">Very often</option>
+            </select>
+
+            <label for="python_projects">Have you worked on any larger or more complex project in Python?</label>
+            <select id="python_projects" required>
+                <option value="" disabled selected hidden>Select an option</option>
+                <option value="no">No</option>
+                <option value="small">Smaller projects</option>
+                <option value="medium">Several medium-sized projects</option>
+                <option value="large">Large complex projects</option>
+            </select>
+
+            <label for="theory_vs_practice">Do you think you are stronger in theory or practical programming?</label>
+            <select id="theory_vs_practice" required>
+                <option value="" disabled selected hidden>Select an option</option>
+                <option value="theory">More theory</option>
+                <option value="mostly_theory">Mostly theory</option>
+                <option value="balanced">Balanced</option>
+                <option value="mostly_practice">Mostly practical programming</option>
+                <option value="practice">More practical programming</option>
+            </select>
+
+            <label for="ai_usage">How often do you use AI tools (e.g. ChatGPT) while programming?</label>
+            <select id="ai_usage" required>
+                <option value="" disabled selected hidden>Select an option</option>
+                <option value="never">Never</option>
+                <option value="rarely">Rarely</option>
+                <option value="sometimes">Sometimes</option>
+                <option value="often">Often</option>
+                <option value="almost_always">Almost always</option>
+            </select>
+
+            <p id="error-message" class="error-message" style="display: none; text-align: center;"></p>
+            <a class="bottom-link" href="login.html">Already have an account? Sign in here</a>
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        checkAccessCode();
+    </script>
+</body>
+</html>

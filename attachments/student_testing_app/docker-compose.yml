@@ -1,0 +1,35 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "5000:5000"
+    depends_on:
+      - db
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app/backend
+      - ./frontend:/app/frontend
+      - ./final_dataset.csv:/app/final_dataset.csv
+      - ./final_MCQ.csv:/app/final_MCQ.csv
+      - ./load_questions.py:/app/load_questions.py
+      - ${Q_LEARNING_MOUNT}
+      - ${POMDP_MOUNT}
+      - ${STUDENT_DATA_MOUNT}
+
+  db:
+    image: postgres:16-alpine
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  pgdata:
+  q_learning_data:
+  pomdp_data:
+  student_data:

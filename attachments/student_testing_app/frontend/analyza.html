@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Results Analysis</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+      .analysis-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 24px;
+        margin-top: 30px;
+      }
+
+      .analysis-card {
+        background: #fafafa;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      }
+
+      .full-width-card {
+        margin-top: 24px;
+      }
+
+      .analysis-card h3 {
+        margin-top: 0;
+        margin-bottom: 16px;
+        color: #163b65;
+      }
+
+      .strength-box p {
+        margin: 10px 0;
+        line-height: 1.6;
+      }
+
+      .category-chart-wrapper {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto 20px auto;
+      }
+
+      .category-table-wrapper {
+        overflow-x: auto;
+      }
+
+      .category-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+
+      .category-table th,
+      .category-table td {
+        border: 1px solid #d9e2ec;
+        padding: 10px 12px;
+        text-align: left;
+      }
+
+      .category-table th {
+        background: #f1f5f9;
+      }
+
+      .analysis-actions {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+      }
+
+      .analysis-actions .action-btn {
+        flex: 1;
+        max-width: 280px;
+        text-align: center;
+      }
+
+      .feedback-info {
+        margin: 0;
+        color: #1f4d2e;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 style="text-align: center;">Test Results Analysis</h1>
+
+    <div id="analysis-content">
+      <p>🔄 Loading your statistics...</p>
+    </div>
+
+    <div id="analysis-actions" class="btn-container"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="analyza.js"></script>
+  <script src="/script.js"></script>
+  <script>
+    checkAccessCode();
+  </script>
+</body>
+</html>
